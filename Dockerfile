@@ -39,7 +39,7 @@ ADD http://www.eso.org/~fstoehr/footprintfinder.py ${FINDER_PATH}
 RUN chmod 644 ${FINDER_PATH}
 
 ARG OPENCADC_BRANCH=main
-ARG OPENCADC_REPO=opencadc
+ARG OPENCADC_REPO=opencadc-metadata-curation
 
 RUN git clone https://github.com/${OPENCADC_REPO}/caom2tools.git && \
     cd caom2tools && \
